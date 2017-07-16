@@ -13,6 +13,8 @@ The solc compiler is invoked by a command : the developer has to declare it in t
 
 Other plugins may rely on an embedded solc compiler, like for instance the [web3j-maven-plugin](https://github.com/web3j/web3j-maven-plugin).
 
+**The Solc Maven Plugin might merge with the Web3J's Maven plugin.**
+
 I'm not convinced by the embedded approach because embedding a solc compiler in JAR:
 - creates a strong bound between the plugin and a certain solc compiler (runtime + version).
 - may not work in all environments
